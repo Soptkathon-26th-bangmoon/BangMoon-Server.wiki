@@ -10,6 +10,7 @@
 
 | 속성명 | 설명   | 타입 |
 | ------ | ------ | ------ |
+| p_idx |  프로젝트 인덱스  | String |  
 | p_poster_img |  포스터 이미지  | String |  
 | p_name |  이름  | String |  
 | p_genre |  장르  | String |  
