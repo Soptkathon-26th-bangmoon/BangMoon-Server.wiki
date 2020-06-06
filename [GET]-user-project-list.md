@@ -10,6 +10,7 @@
 
 | 속성명 | 설명   | 타입 |
 | ------ | ------ | ------ |
+| p_idx|  인덱스| INT |
 | p_poster_img |  포스터 이미지  | String |  
 | p_name |  이름  | String |  
 | p_genre |  장르  | String |  
@@ -27,6 +28,7 @@
     "message": "success",
     "data": [
         {
+            "p_idx" : 1,
             "p_poster_img": "https//fdghzklnlvkdmvld",
             "p_name": "aaa",
             "p_genre": "연극",
@@ -37,6 +39,7 @@
             "p_percentage ": 1000
         },
         {
+            "p_idx" : 2,
             "p_poster_img": "https//fffdsfvkdmvld",
             "p_name": "ggg",
             "p_genre": "영화",
