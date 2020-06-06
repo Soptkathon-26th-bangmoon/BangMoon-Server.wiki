@@ -22,18 +22,18 @@
     "message": "success",
     "data": [
         {
-            "p_completed_img": "https//fdghzklnlvkdmvld",
-            "p_name": "aaa",
+            "p_completed_img": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff39c0d84-318b-462b-8563-5ed968a04ac6%2F3000003983.jpg?table=block&id=1d728c44-9792-454d-81b5-fb98057a99cc&width=1160&cache=v2",
+            "p_name": "괜찮냐",
             "p_genre": "연극",
-            "p_rate": 15,
-            "p_times": 120
+            "p_rate": "19세 이상",
+            "p_times": "95"
         },
         {
-            "p_completed_img": "https//vdsxcvkdmvld",
-            "p_name": "jjj",
-            "p_genre": "영화",
-            "p_rate": 12,
-            "p_times": 240
+            "p_completed_img": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff39c0d84-318b-462b-8563-5ed968a04ac6%2F3000003983.jpg?table=block&id=1d728c44-9792-454d-81b5-fb98057a99cc&width=1160&cache=v2",
+            "p_name": "괜찮냐",
+            "p_genre": "연극",
+            "p_rate": "19세 이상",
+            "p_times": "95"
         }
     ]
 }
