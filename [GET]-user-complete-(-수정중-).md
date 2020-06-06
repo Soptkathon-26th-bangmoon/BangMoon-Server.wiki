@@ -1,5 +1,4 @@
-## 마이페이지에서 완료된지 가져오기
-
+## 마이페이지에서 완료된 프로젝트 정보 가져오기
 | 메소드 | 경로   | 
 | ------ | ------ | 
 | GET   |  /user/complete | 
@@ -18,9 +17,9 @@
     "status": 200,
     "message": "success",
     "data": [
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"}
+         { "p_complete": 0},
+         { "p_complete": 0},
+         { "p_complete": 0}
     ]
 }
 ```
