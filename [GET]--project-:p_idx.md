@@ -33,13 +33,14 @@
     "data": {
          "p_poster_img" : "https//fdghzklnlvkdmvld",
          "p_genre" : "연극",
-         "p_genre" : "연극",
-         "p_genre" : "연극",
-         "p_genre" : "연극",
-         "p_genre" : "연극",
-         "p_genre" : "연극",
-         "p_genre" : "연극",
-
+         "p_name" : "죽여주는 이야기",
+         "p_money" : "3000",
+         "p_remain_date" : "42",
+         "p_sponsors" : "77",
+         "p_funding_des" : "ㅇ어저ㅣㅏ러ㅣ지롼",
+         "p_gep_information" : "재밌어요오오",
+         "p_story" : "으아아아아아",
+         "p_group_img" : "http:s/dfkdlkzjl"
      }
 }
 ```
