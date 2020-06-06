@@ -24,9 +24,9 @@
     "status": 200,
     "message": "success",
     "data": [
-         { p_poster_img: "https:gjsdgihddflskdjmlsd"},
-         { p_poster_img: "https:gjsdgihddflskdjmlsd"},
-         { p_poster_img: "https:gjsdgihddflskdjmlsd"}
+         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
+         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
+         { "p_poster_img": "https:gjsdgihddflskdjmlsd"}
     ]
 }
 ```
