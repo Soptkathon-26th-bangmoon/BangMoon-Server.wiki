@@ -9,7 +9,11 @@
 
 | 속성명 | 설명   | 타입 |
 | ------ | ------ | ------ |
-| p_complete |  완료  | INT |  
+| p_completed_img |  완료  | INT |  
+| p_name |  이름  | String |  
+| p_genre |  장르  | String |  
+| p_rate |  나이제한  | INT |
+| p_times |  상영시간  | INT |
 
 #### 성공
 ```json
@@ -17,9 +21,20 @@
     "status": 200,
     "message": "success",
     "data": [
-         { "p_complete": 0},
-         { "p_complete": 0},
-         { "p_complete": 0}
+        {
+            "p_completed_img": "https//fdghzklnlvkdmvld",
+            "p_name": "aaa",
+            "p_genre": "연극",
+            "p_rate": 15,
+            "p_times": 120
+        },
+        {
+            "p_completed_img": "https//vdsxcvkdmvld",
+            "p_name": "jjj",
+            "p_genre": "영화",
+            "p_rate": 12,
+            "p_times": 240
+        }
     ]
 }
 ```
