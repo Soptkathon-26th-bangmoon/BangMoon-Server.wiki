@@ -1,8 +1,8 @@
-## 마이 페이지에서 진행중인 프로젝트 정보 가져오기
+## 마이페이지에서 프로젝트 목록 가져오기
 
 | 메소드 | 경로   | 
 | ------ | ------ | 
-| GET   |  /user/project/list | 
+| GET   |   /project/list | 
 
 
 
@@ -13,9 +13,11 @@
 | p_poster_img |  포스터 이미지  | String |  
 | p_name |  이름  | String |  
 | p_genre |  장르  | String |  
-| p_date |  날짜  | String |  
-| p_money |  모인금액  | INT |  
-
+| p_date |  날짜  | INT |  
+| p_total_money |  모인금액  | INT |  
+| p_rate |  나이제한  | INT |
+| p_times |  상영시간  | INT |
+| p_percentage |  펀딩 퍼센테이지  | INT |
 
 
 #### 성공
@@ -24,9 +26,26 @@
     "status": 200,
     "message": "success",
     "data": [
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"}
+        {
+            "p_poster_img": "https//fdghzklnlvkdmvld",
+            "p_name": "aaa",
+            "p_genre": "연극",
+            "p_date": 14,
+            "p_total_money": 100000,
+            "p_rate": 15,
+            "p_times": 120,
+            "p_percentage ": 1000
+        },
+        {
+            "p_poster_img": "https//fffdsfvkdmvld",
+            "p_name": "ggg",
+            "p_genre": "영화",
+            "p_date": 23,
+            "p_total_money": 160000,
+            "p_rate": 12,
+            "p_times": 150,
+            "p_percentage ": 1000
+        }
     ]
 }
 ```
