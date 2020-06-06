@@ -19,7 +19,7 @@
 | p_name |  작품 이름  | String |  
 | p_funding_money |  펀딩 금액  | INT |  
 | p_total_money |  모인 금액  | INT |  
-| p_remain_date |  남은 시간  | String |  
+| p_date |  남은 시간  | String |  
 | p_sponsors |  후원자  | INT |  
 | p_funding_des |  펀딩 설명  | String |  
 | p_information |  프로젝트 소개  | String |  
