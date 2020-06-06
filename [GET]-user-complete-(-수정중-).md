@@ -9,7 +9,7 @@
 
 | 속성명 | 설명   | 타입 |
 | ------ | ------ | ------ |
-| p_completed_img |  완료  | INT |  
+| p_completed_img |  완료  | String |  
 | p_name |  이름  | String |  
 | p_genre |  장르  | String |  
 | p_rate |  나이제한  | INT |
