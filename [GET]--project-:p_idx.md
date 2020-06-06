@@ -37,7 +37,7 @@
          "p_genre" : "연극",
          "p_name" : "죽여주는 이야기",
          "p_funding_money" : "3000",
-         "p_gogla_money" : "32423402200",
+         "p_goal_money " : "3242340200",
          "p_total_money" : "324234000",
          "p_remain_date" : "42",
          "p_sponsors" : "77",
