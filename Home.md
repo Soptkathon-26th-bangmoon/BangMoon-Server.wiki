@@ -2,7 +2,7 @@
 - [[GET] /proejct/deadline ](https://github.com/Soptkathon-26th-bangmoon/BangMoon-Server/wiki/%5BGET%5D--project-deadline)
     - 마감임박 프로젝트 이미지 가져오기
 
-- [[GET] /project/list ]()
+- [[GET] /project/list ](https://github.com/Soptkathon-26th-bangmoon/BangMoon-Server/wiki/%5BGET%5D-project-list)
     - 프로젝트 목록 가져오기
 
 ### 상세 페이지
