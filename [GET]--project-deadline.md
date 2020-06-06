@@ -19,9 +19,15 @@
     "status": 200,
     "message": "success",
     "data": [
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"}
+        {
+            "p_poster_img": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff39c0d84-318b-462b-8563-5ed968a04ac6%2F3000003983.jpg?table=block&id=1d728c44-9792-454d-81b5-fb98057a99cc&width=1160&cache=v2"
+        },
+        {
+            "p_poster_img": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff39c0d84-318b-462b-8563-5ed968a04ac6%2F3000003983.jpg?table=block&id=1d728c44-9792-454d-81b5-fb98057a99cc&width=1160&cache=v2"
+        },
+        {
+            "p_poster_img": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff39c0d84-318b-462b-8563-5ed968a04ac6%2F3000003983.jpg?table=block&id=1d728c44-9792-454d-81b5-fb98057a99cc&width=1160&cache=v2"
+        }
     ]
 }
 ```
