@@ -1,3 +1,18 @@
-## 메인 화면
+### 메인 화면
 - [[GET] /proejct/deadline ](https://github.com/Soptkathon-26th-bangmoon/BangMoon-Server/wiki/%5BGET%5D--project-deadline)
+    - 마감임박 프로젝트 이미지 가져오기
 
+- [[GET] /project/list ]()
+    - 프로젝트 목록 가져오기
+
+### 상세 페이지
+- [[GET] /project/:p_idx]()
+     - 프로젝트 상세 정보 가져오기
+
+### 마이페이지
+- [[GET] /user]()
+     - 유저 정보 가져오기
+- [[GET] /user/project/list]()
+     - 유저가 펀딩한 진행중인 프로젝트 정보 가져오기
+- [[GET] /user/complete]()
+     - 유저가 펀딩한 완료된 프로젝트 정보 가져오기
