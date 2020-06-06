@@ -17,7 +17,8 @@
 | p_poster_img |  포스터 이미지  | String |  
 | p_genre | 장르  | String |  
 | p_name |  작품 이름  | String |  
-| p_money |  모인 금액  | INT |  
+| p_funding_money |  펀딩 금액  | INT |  
+| p_total_money |  모인 금액  | INT |  
 | p_remain_date |  남은 시간  | String |  
 | p_sponsors |  후원자  | INT |  
 | p_funding_des |  펀딩 설명  | String |  
@@ -34,7 +35,8 @@
          "p_poster_img" : "https//fdghzklnlvkdmvld",
          "p_genre" : "연극",
          "p_name" : "죽여주는 이야기",
-         "p_money" : "3000",
+         "p_funding_money" : "3000",
+         "p_total_money" : "324234000",
          "p_remain_date" : "42",
          "p_sponsors" : "77",
          "p_funding_des" : "ㅇ어저ㅣㅏ러ㅣ지롼",
