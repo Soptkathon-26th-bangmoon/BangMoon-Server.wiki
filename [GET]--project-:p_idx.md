@@ -32,6 +32,14 @@
     "message": "success",
     "data": {
          "p_poster_img" : "https//fdghzklnlvkdmvld",
+         "p_genre" : "연극",
+         "p_genre" : "연극",
+         "p_genre" : "연극",
+         "p_genre" : "연극",
+         "p_genre" : "연극",
+         "p_genre" : "연극",
+         "p_genre" : "연극",
+
      }
 }
 ```
