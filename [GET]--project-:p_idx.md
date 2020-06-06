@@ -19,6 +19,7 @@
 | p_name |  작품 이름  | String |  
 | p_funding_money |  펀딩 금액  | INT |  
 | p_total_money |  모인 금액  | INT |  
+| p_goal_money |  목표 금액  | INT |  
 | p_remain_date |  남은 시간  | String |  
 | p_sponsors |  후원자  | INT |  
 | p_funding_des |  펀딩 설명  | String |  
@@ -36,6 +37,7 @@
          "p_genre" : "연극",
          "p_name" : "죽여주는 이야기",
          "p_funding_money" : "3000",
+         "p_gogla_money" : "32423402200",
          "p_total_money" : "324234000",
          "p_remain_date" : "42",
          "p_sponsors" : "77",
