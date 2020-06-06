@@ -18,11 +18,9 @@
 {
     "status": 200,
     "message": "success",
-    "data": [
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"},
-         { "p_poster_img": "https:gjsdgihddflskdjmlsd"}
-    ]
+    "data": { 
+          "user_name ": "김방문"
+      }
 }
 ```
 #### 실패
