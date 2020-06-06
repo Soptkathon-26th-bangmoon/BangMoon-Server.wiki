@@ -17,7 +17,7 @@
 | p_date |  날짜  | INT |  
 | p_total_money |  모인금액  | INT |  
 | p_rate |  나이제한  | String|
-| p_times |  상영시간  | INT|
+| p_times |  상영시간  | String|
 | p_percentage |  펀딩 퍼센테이지  | INT |
 
 
